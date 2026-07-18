@@ -1,0 +1,66 @@
+{
+  "brightspark.agency": {
+    "company": "BrightSpark Marketing",
+    "kind": "marketing agency",
+    "emails": [
+      "hello@brightspark.agency",
+      "jobs@brightspark.agency"
+    ],
+    "signals": [
+      "hiring",
+      "runs_ads",
+      "has_clients"
+    ],
+    "is_agency": true
+  },
+  "loopcreative.co": {
+    "company": "Loop Creative",
+    "kind": "marketing agency",
+    "emails": [
+      "sara@loopcreative.co"
+    ],
+    "signals": [
+      "has_clients"
+    ],
+    "is_agency": true
+  },
+  "pixelforge.io": {
+    "company": "PixelForge",
+    "kind": "marketing agency",
+    "emails": [
+      "info@pixelforge.io"
+    ],
+    "signals": [
+      "hiring",
+      "has_clients"
+    ],
+    "is_agency": true
+  },
+  "quietbrand.studio": {
+    "company": "Quiet Brand Studio",
+    "kind": "marketing agency",
+    "emails": [
+      "contact@quietbrand.studio"
+    ],
+    "signals": [],
+    "is_agency": true
+  },
+  "smilecare.dental": {
+    "company": "SmileCare Dental",
+    "kind": "dental clinic",
+    "emails": [
+      "reception@smilecare.dental"
+    ],
+    "signals": [],
+    "is_agency": false
+  },
+  "olivetree.restaurant": {
+    "company": "Olive Tree",
+    "kind": "restaurant",
+    "emails": [
+      "bookings@olivetree.restaurant"
+    ],
+    "signals": [],
+    "is_agency": false
+  }
+}

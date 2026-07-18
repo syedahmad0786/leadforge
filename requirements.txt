@@ -1,0 +1,7 @@
+dnspython>=2.6
+streamlit>=1.35
+pandas>=2.1
+# optional live-fetch stealth (browser TLS fingerprint):
+# pip install curl_cffi
+# optional LLM ICP-gap fill:
+# pip install langchain-core langchain-ollama langchain-groq

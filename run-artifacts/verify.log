@@ -1,0 +1,21 @@
+1) gibberish -> ICP
+  [PASS] 'skip anyone without clients' -> req⊇['has_clients'], exc=[]
+  [PASS] 'not hiring' -> req⊇[], exc=['hiring']
+  [PASS] 'no paid ads please' -> req⊇[], exc=['runs_ads']
+  [PASS] 'agencies that run ads and are hiring' -> req⊇['hiring', 'runs_ads'], exc=[]
+2) ranking on the marketing-agency query
+      A  85 BrightSpark Marketing
+      A  82 PixelForge
+      B  67 Loop Creative
+      C   0 Quiet Brand Studio
+      C   0 SmileCare Dental Clinic
+      C   0 Olive Tree Restaurant
+  [PASS] evidence-bearing agencies strictly outrank all decoys
+  [PASS] top lead is BrightSpark (all 3 signals)
+3) extraction fidelity
+  [PASS] all planted emails extracted, none invented
+4) tier gate
+  [PASS] public tier returns exactly 3
+  [PASS] public tier disables export
+
+VERIFIED
